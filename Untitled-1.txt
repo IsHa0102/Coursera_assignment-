@@ -1,0 +1,30 @@
+# Final Project: Introduction to Data Science Tools with JupyterLite
+
+## Introduction
+In this notebook I demonstrate basic JupyterLite usage and list common data science languages, libraries and tools. I also include a few simple arithmetic examples and a conversion example to show runnable code cells.
+
+## Data Science Languages
+- Python  
+- R  
+- SQL  
+- Julia  
+- Scala
+
+## Data Science Libraries (examples)
+- Python: NumPy, pandas, Matplotlib, scikit-learn  
+- R: ggplot2, dplyr, tidyr  
+- Julia: DataFrames.jl, Flux.jl
+
+## Data Science Tools
+
+| Category        | Example Tools |
+|-----------------|---------------|
+| Notebook        | Jupyter, JupyterLite |
+| Version control | Git, GitHub    |
+| Visualization   | Tableau, Matplotlib |
+| Cloud / Platforms | Google Colab, Binder, Skills Network Labs |
+| ML Frameworks   | TensorFlow, PyTorch, scikit-learn |
+
+## Arithmetic expression examples
+Below are simple runnable code cells showing arithmetic operations and a minutes-to-hours converter.
+ 
